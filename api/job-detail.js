@@ -13,7 +13,7 @@ module.exports = async function handler(req, res) {
     );
     if (!result.rows.length) return res.status(404).json({ error: 'Lowongan tidak ditemukan.' });
     return res.status(200).json(formatJob(result.rows[0]));
-  } catch {
-    return failed(res);
+  } catch (error) {
+    return failed(res, error);
   }
 };

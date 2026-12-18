@@ -18,7 +18,7 @@ module.exports = async function handler(req, res) {
       order by l.created_at desc, l.id desc
     `, [search, category, location, type]);
     return res.status(200).json(result.rows.map(formatJob));
-  } catch {
-    return failed(res);
+  } catch (error) {
+    return failed(res, error);
   }
 };
