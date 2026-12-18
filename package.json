@@ -3,5 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "description": "JobConnect job portal prototype based on the supplied final report",
-  "scripts": { "start": "node server.js" }
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
 }
